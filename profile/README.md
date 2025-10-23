@@ -10,20 +10,20 @@ We believe in the power of open collaboration and giving back to the community. 
 
 Here are some of our featured projects that you can explore:
 
-* [Bananas](https://getbananas.net)
+* [Bananas](https://getbananas.net) -
   A simple, cross-platform screen-sharing tool. Bananas uses a peer-to-peer connection for easy screen sharing without the need for an account or server infrastructure.  
-* [Kulala.nvim](https://neovim.getkulala.net)
+* [Kulala.nvim](https://neovim.getkulala.net) -
   A fully-featured HTTP client interface for Neovim. It allows you to make HTTP requests directly from your editor and supports various protocols and features, including scripting and testing.  
-* [Zana](https://getzana.net)
+* [Zana](https://getzana.net) -
   A minimal command-line and terminal user interface for managing Language Server Protocol (LSP) servers, Debug Adapter Protocol (DAP) servers, linters, and formatters.  
-* [Kuba](https://kuba.mwco.app)
+* [Kuba](https://kuba.mwco.app) -
   A tool that helps you manage environment variables by passing secrets directly from cloud providers like GCP, AWS, Azure, and OpenBao Secrets to your application, helping you to get rid of .env files.
-* [OpenDeck-Ajazz](https://opendeck.mwco.app)
+* [OpenDeck-Ajazz](https://opendeck.mwco.app) -
   Linux software for your Ajazz stream controller devices.
-* [Timetrack](https://github.com/mistweaverco/timetrack)
-  Linux software for your Ajazz stream controller devices.
+* [Timetrack](https://github.com/mistweaverco/timetrack) -
+  Simple desktop 🖥️ application to track your time ⏰ spent on different projects 🎉.
 * Themes
-  - VHS Era
+  - VHS Era - Retro 80s Themed Color Schemes
     - [Neovim](https://github.com/mistweaverco/vhs-era-theme.nvim)
     - [Terminals](https://github.com/mistweaverco/vhs-era-theme.terminal)
 
